@@ -1,0 +1,4 @@
+D:/calculator_project/build/CMakeFiles/calc.dir
+D:/calculator_project/build/CMakeFiles/calc_app.dir
+D:/calculator_project/build/CMakeFiles/edit_cache.dir
+D:/calculator_project/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,5 @@
+# ninja log v7
+2	114	7844171672614058	CMakeFiles/calc.dir/src/calculator.cpp.obj	7329065cdbf80c7b
+116	420	7844171673742767	libcalc.a	2e34fc31eb8f2215
+10	483	7844171672692808	CMakeFiles/calc_app.dir/src/main.cpp.obj	ff4f62a96a808a72
+485	795	7844171677435923	calc_app.exe	37dc713ade4f731d
